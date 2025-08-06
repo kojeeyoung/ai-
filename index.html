@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>뮤직뱅크 - AI 작사가</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>뮤직뱅크 <span class="subtitle">AI 작사가</span></h1>
+    <div class="input-section">
+      <label for="topic">주제/내용 입력</label>
+      <textarea id="topic" placeholder="노래의 주제나 내용을 입력하세요..."></textarea>
+    </div>
+    <div class="apikey-section">
+      <label for="apikey">재미니 API 키</label>
+      <input type="password" id="apikey" placeholder="API 키를 입력하세요" />
+      <button id="save-apikey">저장</button>
+    </div>
+    <button id="generate">가사 생성</button>
+    <div class="output-section">
+      <h2>생성된 가사 & 스타일</h2>
+      <pre id="lyrics-output"></pre>
+      <button id="copy-lyrics">복사하기</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
